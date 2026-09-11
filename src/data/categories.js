@@ -68,8 +68,81 @@ const categories = [
   {
     id: "inox",
     title: "Inox",
-    description: "SAN METAL BY BEN AMOR vous propose une vaste gamme de produits en acier inoxydable, alliant résistance à la corrosion, durabilité et respect des normes sanitaires. Nous offrons plusieurs nuances recherchées (304L, 316L) avec des finitions variées, parfaitement adaptées aux industries agroalimentaires, médicales, architecturales et décoratives. Nos contrôles qualité assurent traçabilité et fiabilité à chaque étape.",
-    image: "/assets/images/thumbnails/inox/category.jpg"
+    description: "SAN METAL BY BEN AMOR vous propose une gamme complète de produits en acier inoxydable : tubes ronds, carrés et rectangulaires, tôles, bobines, profilés et raccords. Disponibles dans les nuances les plus demandées (304, 304L, 316L) et en plusieurs finitions, nos produits inox allient résistance à la corrosion, hygiène et esthétique. Ils répondent aux exigences du bâtiment, de l'agroalimentaire, de l'industrie et de la décoration partout en Tunisie.",
+    image: "/assets/images/products/inox/inox-tube-rond.webp",
+    productsTitle: "Nos produits inox",
+    sections: [
+      {
+        title: "Tubes inox pour tous vos projets",
+        text: "Du tube décoratif pour garde-corps au tube technique pour la tuyauterie industrielle, nous couvrons l'essentiel des besoins en tubes inox.",
+        items: [
+          "Tubes ronds soudés laser ou HF, du Ø10mm au Ø508mm",
+          "Tubes DIN et SMS pour les installations agroalimentaires",
+          "Tubes carrés et rectangulaires pour la menuiserie et les structures",
+          "Tubes schedule 10S et 40S en 304L et 316L",
+          "Finitions brossée, polie ou brute selon l'usage"
+        ]
+      },
+      {
+        title: "Tôles et bobines inox",
+        text: "Nos tôles et bobines se prêtent aussi bien à la découpe et au pliage qu'aux habillages décoratifs.",
+        items: [
+          "Tôles alimentaires pour cuisines professionnelles et équipements",
+          "Tôles larmées pour sols et marches antidérapants",
+          "Tôles décoratives pour façades, ascenseurs et mobilier",
+          "Bobines laminées à froid et laminées à chaud",
+          "Finitions 2B, brossée ou polie"
+        ]
+      },
+      {
+        title: "Profilés, barres et raccords",
+        text: "Pour compléter vos ouvrages, nous proposons les profilés et accessoires inox indispensables.",
+        items: [
+          "Cornières et ronds pleins",
+          "Coudes, tés, réductions et brides",
+          "Vannes et raccords pour réseaux de fluides",
+          "Tenue durable en milieu humide, salin ou industriel"
+        ]
+      },
+      {
+        title: "Applications de l'acier inoxydable",
+        text: "Matériau polyvalent, l'inox s'impose partout où la durabilité et l'hygiène comptent.",
+        items: [
+          "Bâtiment : garde-corps, rampes, escaliers, façades",
+          "Agroalimentaire : cuves, convoyeurs, installations hygiéniques",
+          "Industrie : tuyauteries, réservoirs, équipements chimiques",
+          "Décoration et agencement intérieur"
+        ]
+      }
+    ],
+    highlights: [
+      { title: "35 ans d'expérience", text: "Une expertise reconnue en métallurgie au service de vos projets." },
+      { title: "Stock disponible", text: "Des produits inox prêts à livrer pour des délais courts." },
+      { title: "Découpe sur mesure", text: "Tubes, tôles et barres découpés selon vos dimensions." },
+      { title: "Conseil technique", text: "Une équipe pour vous aider à choisir la bonne nuance et la bonne finition." }
+    ],
+    faq: [
+      {
+        question: "Pourquoi choisir l'inox plutôt que l'acier galvanisé ?",
+        answer: "L'acier inoxydable résiste naturellement à la corrosion sans revêtement. Il ne s'écaille pas, se nettoie facilement et conserve son aspect dans le temps, ce qui en fait le choix idéal pour les milieux humides, alimentaires ou extérieurs."
+      },
+      {
+        question: "Quelle est la différence entre l'inox 304L et 316L ?",
+        answer: "Le 304L convient à la majorité des usages intérieurs, alimentaires et décoratifs. Le 316L contient du molybdène qui renforce sa résistance aux chlorures : il est recommandé en bord de mer, autour des piscines et dans l'industrie chimique."
+      },
+      {
+        question: "Proposez-vous la découpe sur mesure ?",
+        answer: "Oui, nous découpons les tubes, tôles et barres inox selon vos dimensions pour vous livrer des pièces prêtes à l'emploi."
+      },
+      {
+        question: "Comment obtenir un devis ?",
+        answer: "Contactez notre équipe par téléphone ou via le formulaire de contact en précisant la nuance, les dimensions et les quantités souhaitées. Nous vous répondons rapidement avec une offre adaptée."
+      },
+      {
+        question: "Livrez-vous partout en Tunisie ?",
+        answer: "Oui, depuis Sfax nous livrons nos produits inox dans toutes les régions de Tunisie."
+      }
+    ]
   },
   {
     id: "aluminium",

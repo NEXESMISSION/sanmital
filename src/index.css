@@ -68,6 +68,10 @@ html {
 
 body {
   margin: 0;
+  /* Force the light theme so pages never inherit a dark browser background */
+  color-scheme: light;
+  background-color: var(--background);
+  color: var(--foreground);
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;

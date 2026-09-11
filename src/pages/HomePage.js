@@ -212,7 +212,8 @@ function ProductsSection() {
     fer_marchands: "/assets/images/thumnailes/Fer marchands.jpg",
     accessoires_charpente: "/assets/images/thumnailes/Accessoires Charpente.jpg",
     aciers_speciaux: "/assets/images/thumnailes/Aciers Spéciaux.jpg",
-    ossature_metallique: "/assets/images/thumnailes/Ossature métallique.webp"
+    ossature_metallique: "/assets/images/thumnailes/Ossature métallique.webp",
+    inox: "/assets/images/products/inox/inox-tube-rond.webp"
   };
   
   const allCategories = [
@@ -226,7 +227,8 @@ function ProductsSection() {
     { id: 'fer_marchands', title: 'Fer marchands' },
     { id: 'accessoires_charpente', title: 'Accessoires Charpente' },
     { id: 'aciers_speciaux', title: 'Aciers Spéciaux' },
-    { id: 'ossature_metallique', title: 'Ossature métallique' }
+    { id: 'ossature_metallique', title: 'Ossature métallique' },
+    { id: 'inox', title: 'Inox' }
   ];
 
   return (
