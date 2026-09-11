@@ -2,7 +2,7 @@ const panneauxSandwich = [
   {
     id: "panneaux-bardage-fixation-cachee",
     title: "Panneaux de bardage fixation cachée",
-    image: "/assets/images/products/Panneaux de bardage fixation cachée.png",
+    image: "/assets/images/products/Panneaux de bardage fixation cachée.webp",
     description: "Panneaux sandwich pour façades avec système de fixation invisible",
     longDescription: "Les panneaux de bardage à fixation cachée offrent une solution esthétique et performante pour l'isolation et l'habillage des façades de bâtiments industriels et commerciaux. Leur système d'assemblage innovant dissimule les fixations, garantissant un rendu visuel épuré tout en assurant une parfaite étanchéité et isolation thermique.",
     category: "panneaux_sandwich",
@@ -19,7 +19,7 @@ const panneauxSandwich = [
   {
     id: "panneaux-couverture",
     title: "Panneaux de couverture",
-    image: "/assets/images/products/Panneaux de couverture.png",
+    image: "/assets/images/products/Panneaux de couverture.webp",
     description: "Panneaux sandwich pour toiture avec haute résistance mécanique",
     longDescription: "Les panneaux sandwich de couverture combinent isolation thermique et étanchéité pour les toitures de bâtiments industriels et commerciaux. Leur conception spécifique permet une excellente résistance aux charges climatiques (neige, vent) et une pose rapide grâce au système d'emboîtement optimisé et aux nervures renforcées.",
     category: "panneaux_sandwich",
@@ -36,7 +36,7 @@ const panneauxSandwich = [
   {
     id: "panneaux-froid-bardage",
     title: "Panneaux froid de bardage",
-    image: "/assets/images/products/Panneaux froid de bardage.png",
+    image: "/assets/images/products/Panneaux froid de bardage.webp",
     description: "Panneaux sandwich spéciaux pour chambres froides et entrepôts frigorifiques",
     longDescription: "Les panneaux sandwich frigorifiques sont spécialement conçus pour la construction de chambres froides et d'entrepôts réfrigérés. Leur composition assure une isolation thermique exceptionnelle, une parfaite étanchéité à la vapeur d'eau et une résistance aux conditions d'utilisation spécifiques des environnements à température contrôlée.",
     category: "panneaux_sandwich",
@@ -53,8 +53,8 @@ const panneauxSandwich = [
   {
     id: "panneaux-sandwich-laine-de-roche",
     title: "PANNEAUX SANDWICH EN LAINE DE ROCHE",
-    image: "/assets/images/products/PANNEAUX SANDWICH EN LAINE DE ROCHE.jpg",
-    specImage: "PANNEAUX SANDWICH EN LAINE DE ROCHE.png",
+    image: "/assets/images/products/PANNEAUX SANDWICH EN LAINE DE ROCHE.webp",
+    specImage: "PANNEAUX SANDWICH EN LAINE DE ROCHE.webp",
     description: "Panneaux sandwich avec isolation en laine de roche pour haute résistance au feu",
     longDescription: "Les panneaux sandwich en laine de roche offrent une excellente résistance au feu et une isolation thermique et acoustique supérieure. Ils sont idéaux pour les bâtiments où la sécurité incendie est une priorité, comme les établissements recevant du public, les bâtiments industriels à risque ou les entrepôts de stockage sensible.",
     category: "panneaux_sandwich",

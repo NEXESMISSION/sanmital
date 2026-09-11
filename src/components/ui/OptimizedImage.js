@@ -32,6 +32,8 @@ const OptimizedImage = ({
           display: "block"
         }}
         loading={priority ? "eager" : "lazy"}
+        decoding={priority ? "auto" : "async"}
+        fetchpriority={priority ? "high" : undefined}
         onError={(e) => {
           // On error, replace with a placeholder
           e.target.onerror = null; // Prevent infinite loop

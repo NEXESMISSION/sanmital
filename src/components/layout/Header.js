@@ -60,7 +60,7 @@ function Header({ isAboutPage }) {
           <div className="flex-shrink-0">
             <Link to="/" className="block">
               <img 
-                src="https://i.ibb.co/RkLrLqXk/logod.png" 
+                src="/assets/images/logo.webp" 
                 alt="SAN METAL BY BEN AMOR Logo" 
                 className="h-20 sm:h-24 md:h-28 w-auto" /* Further increased size for all breakpoints */
               />

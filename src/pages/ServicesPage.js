@@ -127,7 +127,7 @@ function ServicesPage() {
             <div>
               <div className="mb-8">
                 <img
-                  src="/1.jpg"
+                  src="/1.webp"
                   alt="Réparation Machine et Poste Soudure"
                   className="rounded-lg shadow-xl w-full h-auto object-cover"
                 />
@@ -178,7 +178,7 @@ function ServicesPage() {
             <div className="mb-12 lg:mb-0 order-2 lg:order-1">
               <div className="mb-8">
                 <img
-                  src="/2.jpg"
+                  src="/2.webp"
                   alt="Formation professionnelle"
                   className="rounded-lg shadow-xl w-full h-auto object-cover"
                 />
@@ -342,7 +342,7 @@ function ServicesPage() {
             <div>
               <div className="mb-8">
                 <img
-                  src="/6.jpg"
+                  src="/6.webp"
                   alt="Découpe et perçage"
                   className="rounded-lg shadow-xl w-full h-auto object-cover"
                 />
@@ -350,14 +350,14 @@ function ServicesPage() {
               <div className="grid grid-cols-2 gap-4">
                 <div className="relative">
                   <img
-                    src="/7.jpg"
+                    src="/7.webp"
                     alt="Service de découpe"
                     className="rounded-lg shadow-lg w-full h-48 object-cover"
                   />
                 </div>
                 <div className="relative">
                   <img
-                    src="/8.jpg"
+                    src="/8.webp"
                     alt="Service de perçage"
                     className="rounded-lg shadow-lg w-full h-48 object-cover"
                   />

@@ -30,7 +30,7 @@ function AboutPage() {
             <div className="mb-12 lg:mb-0">
               <div className="relative">
                 <img
-                  src="/assets/images/factory.png"
+                  src="/assets/images/factory.webp"
                   alt="Usine SAN METAL"
                   className="rounded-lg shadow-xl w-full h-auto"
                 />

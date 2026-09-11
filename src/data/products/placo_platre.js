@@ -2,7 +2,7 @@ const placoPlatre = [
   {
     id: "placo-standard",
     title: "Placo Standard",
-    image: "/assets/images/products/placo plâtre.jpg",
+    image: "/assets/images/products/placo plâtre.webp",
     specImage: null,
     description: "Plaques de plâtre standard pour cloisons et plafonds",
     longDescription: "SAN METAL BY BEN AMOR vous propose une gamme complète de plaques de plâtre standard pour tous vos projets de construction intérieure. Ces plaques sont idéales pour la réalisation de cloisons, plafonds et doublages dans les espaces résidentiels et commerciaux.",

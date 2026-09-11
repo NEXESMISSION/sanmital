@@ -17,7 +17,7 @@ function Footer({ isAboutPage }) {
           <div className="lg:col-span-2">
             <div className="mb-4">
               <img 
-                src="https://i.ibb.co/RkLrLqXk/logod.png" 
+                src="/assets/images/logo.webp" 
                 alt="SAN METAL BY BEN AMOR Logo" 
                 className="h-16 w-auto bg-white p-2" 
               />

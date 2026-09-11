@@ -15,7 +15,7 @@ const categories = [
     id: "tubes",
     title: "Tubes soudés en acier",
     description: "Nos tubes soudés sont obtenus par un procédé de formage et de soudage continu, sans ajout de matière extérieure, assurant une excellente homogénéité. Disponibles en acier laminé à chaud, à froid ou galvanisé, ils respectent les normes NF EN 10219-1 et 2. Plusieurs nuances d'acier sont proposées (S235, S275, S355), adaptées aux traitements de galvanisation et aux différentes applications. Offerts en longueurs standards de 6 m ou sur demande, nos tubes couvrent une large plage d'épaisseurs selon le procédé de fabrication, garantissant polyvalence et fiabilité.",
-    image: "/3.jpg"
+    image: "/3.webp"
   },
   {
     id: "tube_galvanise",

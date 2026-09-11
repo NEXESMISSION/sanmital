@@ -2,7 +2,7 @@ const aciersSpeciaux = [
   {
     id: "fer-rond-42cd4",
     title: "Fer rond Acier 42 CD4",
-    image: "/assets/images/products/Fer rond Acier 42 CD4.jpg",
+    image: "/assets/images/products/Fer rond Acier 42 CD4.webp",
     specImage: null,
     description: "Acier de traitement thermique pour pièces mécaniques résistantes",
     longDescription: "SAN METAL BY BEN AMOR, vous propose une large gamme de Fer rond acier 42 CD4.",
@@ -34,7 +34,7 @@ const aciersSpeciaux = [
   {
     id: "fer-rond-acier-etire",
     title: "Fer rond Acier étiré",
-    image: "/assets/images/products/Fer rond Acier étiré.jpg",
+    image: "/assets/images/products/Fer rond Acier étiré.webp",
     specImage: null,
     description: "Acier calibré de précision pour pièces mécaniques",
     longDescription: "(Pas de description visible)",

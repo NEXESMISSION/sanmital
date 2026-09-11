@@ -32,7 +32,7 @@ const lamesRideaux = [
   {
     id: "boite-rideaux",
     title: "Boite Rideaux",
-    image: "/assets/images/products/Boite Rideaux.png",
+    image: "/assets/images/products/Boite Rideaux.webp",
     description: "Caisson de protection pour mécanisme de rideau métallique",
     longDescription: "SAN METAL BY BEN AMOR, vous propose une large gamme de boites rideaux avec les spécifications suivantes.",
     category: "lames_rideaux",
@@ -47,7 +47,7 @@ const lamesRideaux = [
   {
     id: "flasque",
     title: "Flasque",
-    image: "/assets/images/products/Flasque.png",
+    image: "/assets/images/products/Flasque.webp",
     description: "Support latéral pour axe d'enroulement de rideau métallique",
     longDescription: "Disponibles en différentes épaisseurs de 2mm 350350 à 3mm 400400.",
     category: "lames_rideaux",
@@ -62,7 +62,7 @@ const lamesRideaux = [
   {
     id: "glissiere",
     title: "Glissière",
-    image: "/assets/images/products/Glissière.png",
+    image: "/assets/images/products/Glissière.webp",
     description: "Rail de guidage latéral pour lames de rideau métallique",
     longDescription: "Disponibles en différentes épaisseurs de 40/25 12/10 à 50/30 15/10.",
     category: "lames_rideaux",
@@ -77,7 +77,7 @@ const lamesRideaux = [
   {
     id: "guide-portail",
     title: "Guide Portail",
-    image: "/assets/images/products/Guide Portail.png",
+    image: "/assets/images/products/Guide Portail.webp",
     description: "Système de guidage au sol pour portails coulissants",
     longDescription: "Disponibles en 146, 220, 350.",
     category: "lames_rideaux",
@@ -92,7 +92,7 @@ const lamesRideaux = [
   {
     id: "lame-finale",
     title: "Lame finale",
-    image: "/assets/images/products/Lame finale.png",
+    image: "/assets/images/products/Lame finale.webp",
     description: "Profilé de renfort pour le bas du rideau métallique",
     longDescription: "Disponibles en différentes épaisseurs de 1.2mm à 1.5mm.",
     category: "lames_rideaux",
@@ -107,7 +107,7 @@ const lamesRideaux = [
   {
     id: "lame-perforee",
     title: "Lame perforée",
-    image: "/assets/images/products/Lame perforée.png",
+    image: "/assets/images/products/Lame perforée.webp",
     description: "Lame de rideau avec perforations pour ventilation et visibilité",
     longDescription: "Disponibles en différentes épaisseurs (115mm) 0.8 et 1mm, (110mm et 125mm) 0.8 et 1mm.",
     category: "lames_rideaux",
@@ -122,7 +122,7 @@ const lamesRideaux = [
   {
     id: "lame-rideau-bombee",
     title: "Lame rideau bombée type C",
-    image: "/assets/images/products/Lame rideau bombée type C.png",
+    image: "/assets/images/products/Lame rideau bombée type C.webp",
     description: "Lame galbée pour rideaux métalliques enroulables",
     longDescription: "Disponibles en (115 mm) épaisseur 0.7, 0.8 et 1mm longueur 4.4, 5 et 6m.",
     category: "lames_rideaux",
@@ -137,7 +137,7 @@ const lamesRideaux = [
   {
     id: "lame-rideau-plane",
     title: "Lame rideau plane",
-    image: "/assets/images/products/Lame rideau plane.png",
+    image: "/assets/images/products/Lame rideau plane.webp",
     description: "Lame plate pour rideaux métalliques compacts",
     longDescription: "Disponibles en différentes épaisseurs 0.5, 0.6, 0.7, 0.8 et 1mm de longueur 4.4, 5, et 6m.",
     category: "lames_rideaux",
@@ -152,7 +152,7 @@ const lamesRideaux = [
   {
     id: "monorail",
     title: "Monorail",
-    image: "/assets/images/products/Monorail.png",
+    image: "/assets/images/products/Monorail.webp",
     description: "Rail de guidage supérieur pour portes suspendues",
     longDescription: "SAN METAL BY BEN AMOR, vous propose une large gamme de Monorail.",
     category: "lames_rideaux",
@@ -167,7 +167,7 @@ const lamesRideaux = [
   {
     id: "tube-rail",
     title: "Tube rail",
-    image: "/assets/images/products/Tube rail.png",
+    image: "/assets/images/products/Tube rail.webp",
     description: "Rail tubulaire pour systèmes de portes coulissantes",
     longDescription: "SAN METAL BY BEN AMOR, vous propose une large gamme de Tube rail.",
     category: "lames_rideaux",

@@ -82,6 +82,7 @@ function Hero() {
                 <OptimizedImage
                   src={slide.image}
                   alt={slide.title}
+                  priority={index === 0}
                   className="w-full h-full object-cover"
                   width="100%"
                   height="100%"
@@ -168,14 +169,14 @@ function ProductsSection() {
   // Import product images
   const productImages = {
     poutrelles: "/assets/images/thumnailes/Poutrelles.webp",
-    toles: "/assets/images/thumnailes/Tôles.jpg",
-    tubes: "/3.jpg",
-    tube_galvanise: "/assets/images/thumnailes/tube galvanisé.jpg",
-    panneaux_sandwich: "/assets/images/thumnailes/Panneaux Sandwich.jpg",
+    toles: "/assets/images/thumnailes/Tôles.webp",
+    tubes: "/3.webp",
+    tube_galvanise: "/assets/images/thumnailes/tube galvanisé.webp",
+    panneaux_sandwich: "/assets/images/thumnailes/Panneaux Sandwich.webp",
     lames_rideaux: "/assets/images/thumnailes/Lames rideaux et accessoires portes.webp",
     pannes: "/assets/images/thumnailes/Pannes C et Z.webp",
-    fer_marchands: "/assets/images/thumnailes/Fer marchands.jpg",
-    accessoires_charpente: "/assets/images/thumnailes/Accessoires Charpente.jpg",
+    fer_marchands: "/assets/images/thumnailes/Fer marchands.webp",
+    accessoires_charpente: "/assets/images/thumnailes/Accessoires Charpente.webp",
     aciers_speciaux: "/assets/images/thumnailes/Aciers Spéciaux.jpg",
     ossature_metallique: "/assets/images/thumnailes/Ossature métallique.webp",
     inox: "/assets/images/products/inox/inox-tube-rond.webp"

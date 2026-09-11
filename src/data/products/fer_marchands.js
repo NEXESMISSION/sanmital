@@ -2,8 +2,8 @@ const ferMarchands = [
   {
     id: "corniere",
     title: "Cornière",
-    image: "/assets/images/products/Cornière.png",
-    specImage: "Cornière Fer marchands.png",
+    image: "/assets/images/products/Cornière.webp",
+    specImage: "Cornière Fer marchands.webp",
     description: "Profilé en L pour assemblages et renforts structurels",
     longDescription: "SAN METAL BY BEN AMOR, vous propose une large gamme de profilés spéciaux.",
     category: "fer_marchands",
@@ -18,8 +18,8 @@ const ferMarchands = [
   {
     id: "fer-carre",
     title: "Fer Carré",
-    image: "/assets/images/products/Fer Carré.jpg",
-    specImage: "Fer Carré.png",
+    image: "/assets/images/products/Fer Carré.webp",
+    specImage: "Fer Carré.webp",
     description: "Barre à section carrée pour ferronnerie et constructions",
     longDescription: "SAN METAL BY BEN AMOR, vous propose une large gamme de profilés spéciaux.",
     category: "fer_marchands",
@@ -34,8 +34,8 @@ const ferMarchands = [
   {
     id: "fer-plat",
     title: "Fer Plat",
-    image: "/assets/images/products/Fer Plat.png",
-    specImage: "Fer Plat.png",
+    image: "/assets/images/products/Fer Plat.webp",
+    specImage: "Fer Plat.webp",
     description: "Barre plate polyvalente pour multiples applications métalliques",
     longDescription: "SAN METAL BY BEN AMOR, vous propose une large gamme de profilés spéciaux.",
     category: "fer_marchands",
@@ -50,8 +50,8 @@ const ferMarchands = [
   {
     id: "fer-rond",
     title: "Fer Rond",
-    image: "/assets/images/products/Fer Rond.png",
-    specImage: "Fer Rond.png",
+    image: "/assets/images/products/Fer Rond.webp",
+    specImage: "Fer Rond.webp",
     description: "Barre à section circulaire pour constructions et mécanismes",
     longDescription: "SAN METAL BY BEN AMOR, vous propose une large gamme de profilés spéciaux.",
     category: "fer_marchands",
@@ -66,8 +66,8 @@ const ferMarchands = [
   {
     id: "fer-t",
     title: "Fer T",
-    image: "/assets/images/products/Fer T.png",
-    specImage: "Fer T.png",
+    image: "/assets/images/products/Fer T.webp",
+    specImage: "Fer T.webp",
     description: "Profilé en forme de T pour renforts et supports",
     longDescription: "SAN METAL BY BEN AMOR, vous propose une large gamme de profilés spéciaux.",
     category: "fer_marchands",
@@ -82,7 +82,7 @@ const ferMarchands = [
   {
     id: "fer-u",
     title: "Fer U",
-    image: "/assets/images/products/Fer U.png",
+    image: "/assets/images/products/Fer U.webp",
     specImage: null,
     description: "Profilé en forme de U pour charpentes et supports",
     longDescription: "SAN METAL BY BEN AMOR, vous propose une large gamme de profilés spéciaux.",

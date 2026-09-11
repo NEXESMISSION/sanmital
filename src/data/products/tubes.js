@@ -4,8 +4,8 @@ const tubes = [
   {
     id: "profiles-speciaux",
     title: "Profilés spéciaux",
-    image: "/assets/images/products/Profilés spéciaux.png",
-    specImage: "Tubes Profilés spéciaux.png",
+    image: "/assets/images/products/Profilés spéciaux.webp",
+    specImage: "Tubes Profilés spéciaux.webp",
     description: "Tubes et profilés de sections spéciales pour besoins spécifiques",
     longDescription: "Notre gamme de profilés spéciaux comprend diverses sections non standards répondant à des besoins techniques ou esthétiques particuliers. Ces produits sont utilisés dans des applications nécessitant des caractéristiques mécaniques spécifiques ou un design unique, comme l'industrie automobile, le mobilier design ou les structures architecturales.",
     category: "tubes",
@@ -20,8 +20,8 @@ const tubes = [
   {
     id: "tube-carre",
     title: "Tube carré",
-    image: "/assets/images/products/Tube carré.png",
-    specImage: "Tube carré.png",
+    image: "/assets/images/products/Tube carré.webp",
+    specImage: "Tube carré.webp",
     description: "Tubes en acier de section carrée pour structures et constructions",
     longDescription: "Disponibles en différentes épaisseurs de 0.7mm à 8mm.",
     category: "tubes",
@@ -36,7 +36,7 @@ const tubes = [
   {
     id: "tube-ovale",
     title: "Tube ovale",
-    image: "/assets/images/products/Tube ovale.png",
+    image: "/assets/images/products/Tube ovale.webp",
     specImage: null,
     description: "Tubes en acier de section ovale pour applications spécifiques",
     longDescription: "SAN METAL BY BEN AMOR, vous propose une large gamme de tubes ovales.",
@@ -52,8 +52,8 @@ const tubes = [
   {
     id: "tube-rectangulaire",
     title: "Tube rectangulaire",
-    image: "/assets/images/products/Tube rectangulaire.png",
-    specImage: "Tube rectangulaire.png",
+    image: "/assets/images/products/Tube rectangulaire.webp",
+    specImage: "Tube rectangulaire.webp",
     description: "Tubes en acier de section rectangulaire pour structures optimisées",
     longDescription: "Disponibles en différentes épaisseurs de 0.7mm à 6mm.",
     category: "tubes",
@@ -68,8 +68,8 @@ const tubes = [
   {
     id: "tube-rond",
     title: "Tube rond",
-    image: "/assets/images/products/Tube rond.png",
-    specImage: "Tube rond.png",
+    image: "/assets/images/products/Tube rond.webp",
+    specImage: "Tube rond.webp",
     description: "Tubes en acier de section circulaire pour diverses applications",
     longDescription: "Disponibles en différentes épaisseurs de 0.7mm à 8mm.",
     category: "tubes",
@@ -84,7 +84,7 @@ const tubes = [
   {
     id: "tube-semi-ovale",
     title: "Tube semi-ovale",
-    image: "/assets/images/products/Tube semi-ovale.png",
+    image: "/assets/images/products/Tube semi-ovale.webp",
     specImage: null,
     description: "Tubes en acier de section semi-ovale pour applications spécifiques",
     longDescription: "Disponibles en différentes épaisseurs de 0.7mm à 8mm.",

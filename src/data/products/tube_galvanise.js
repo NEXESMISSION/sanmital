@@ -2,7 +2,7 @@ const tubeGalvanise = [
   {
     id: "tube-carre-galva",
     title: "Tube carré galva",
-    image: "/assets/images/products/tube carree galva.jpg",
+    image: "/assets/images/products/tube carree galva.webp",
     specImage: null,
     description: "Tubes en acier galvanisé de section carrée pour structures et constructions",
     longDescription: "Disponibles en différentes épaisseurs de 0.7mm à 8mm, les tubes carrés galvanisés offrent une excellente résistance à la corrosion.",
