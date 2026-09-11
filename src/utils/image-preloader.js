@@ -75,9 +75,11 @@ export const isImageCached = (src) => {
   return imageCache.has(src);
 };
 
-export default {
+const imagePreloader = {
   preloadImage,
   preloadImages,
   preloadProductImages,
   isImageCached
 };
+
+export default imagePreloader;

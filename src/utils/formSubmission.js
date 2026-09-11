@@ -40,48 +40,6 @@ export const submitFormToGoogleSheet = async (formData, source = 'website') => {
 };
 
 /**
- * Submit form data using URL parameters
- */
-async function submitViaURLParams(data) {
-  try {
-    // Create URL with parameters
-    const url = new URL(FORM_SUBMISSION_URL);
-    
-    // Add each form field as a URL parameter
-    Object.keys(data).forEach(key => {
-      url.searchParams.append(key, data[key]);
-    });
-    
-    console.log('Submitting via URL params to:', url.toString());
-    
-    // Send the request
-    const response = await fetch(url, {
-      method: 'POST',
-      mode: 'no-cors', // This is important for CORS issues
-      headers: {
-        'Content-Type': 'application/x-www-form-urlencoded',
-      },
-    });
-
-    // Since we're using no-cors, we can't actually read the response
-    return {
-      success: true,
-      message: "Form submitted successfully (URL params method)",
-      method: 'url_params'
-    };
-    
-  } catch (error) {
-    console.error("Error in URL params submission:", error);
-    return {
-      success: false,
-      message: "URL params submission failed",
-      error: error.toString(),
-      method: 'url_params'
-    };
-  }
-}
-
-/**
  * Submit form data using a hidden form (more reliable method)
  */
 async function submitViaHiddenForm(data) {

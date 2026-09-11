@@ -1,5 +1,5 @@
 import React from 'react';
-import { Wrench, GraduationCap, CheckCircle, Settings, Users, Award, Scissors, Tool } from 'lucide-react';
+import { Wrench, GraduationCap, CheckCircle, Settings, Users, Award, Scissors } from 'lucide-react';
 import { Card, CardContent } from '../components/ui/card';
 import Contact from '../components/Contact';
 import SEO from '../components/SEO/SEO';

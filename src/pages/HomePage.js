@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Scissors, ShoppingCart, HeadphonesIcon, ChevronLeft, ChevronRight } from 'lucide-react';
-import { Card, CardContent, CardHeader, CardTitle } from '../components/ui/card';
+import { ArrowRight } from 'lucide-react';
+import { Card, CardContent } from '../components/ui/card';
 import { Button } from '../components/ui/button';
 import products, { getProductsByCategory } from '../data/products';
 import Contact from '../components/Contact';
@@ -9,38 +9,38 @@ import OptimizedImage from '../components/ui/OptimizedImage';
 import SEO from '../components/SEO/SEO';
 import { organizationSchema, localBusinessSchema, websiteSchema } from '../components/SEO/structuredData';
 
+// Hero section images from consolidated path
+const heroImage1 = '/assets/images/hero/1.webp';
+const heroImage2 = '/assets/images/hero/2.jpg';
+const heroImage3 = '/assets/images/hero/3.jpg';
+
+const slides = [
+  {
+    image: heroImage1,
+    title: "QUALITÉ ET SERVICES",
+    subtitle: "NOS MEILLEURS ATOUTS",
+    description: "INÉGALÉS",
+    paragraph: "San Metal by Ben Amor offre une qualité supérieure et un service personnalisé pour tous vos besoins en métallurgie."
+  },
+  {
+    image: heroImage2,
+    title: "EXPERTISE RECONNUE",
+    subtitle: "35 ans d'expérience",
+    description: "EN SIDÉRURGIE",
+    paragraph: "San Metal by Ben Amor s'appuie sur 35 ans d'expérience dans le domaine de la métallurgie."
+  },
+  {
+    image: heroImage3,
+    title: "INNOVATION CONTINUE",
+    subtitle: "ÉQUIPEMENTS MODERNES",
+    description: "SOLUTIONS SUR MESURE",
+    paragraph: "San Metal by Ben Amor investit dans les technologies les plus récentes pour vous offrir des solutions adaptées à vos besoins spécifiques."
+  }
+];
+
 function Hero() {
   const [currentSlide, setCurrentSlide] = useState(0);
   
-  // Hero section images from consolidated path
-  const heroImage1 = '/assets/images/hero/1.webp';
-  const heroImage2 = '/assets/images/hero/2.jpg';
-  const heroImage3 = '/assets/images/hero/3.jpg';
-
-  const slides = [
-    {
-      image: heroImage1,
-      title: "QUALITÉ ET SERVICES",
-      subtitle: "NOS MEILLEURS ATOUTS",
-      description: "INÉGALÉS",
-      paragraph: "San Metal by Ben Amor offre une qualité supérieure et un service personnalisé pour tous vos besoins en métallurgie."
-    },
-    {
-      image: heroImage2,
-      title: "EXPERTISE RECONNUE",
-      subtitle: "35 ans d'expérience",
-      description: "EN SIDÉRURGIE",
-      paragraph: "San Metal by Ben Amor s'appuie sur 35 ans d'expérience dans le domaine de la métallurgie."
-    },
-    {
-      image: heroImage3,
-      title: "INNOVATION CONTINUE",
-      subtitle: "ÉQUIPEMENTS MODERNES",
-      description: "SOLUTIONS SUR MESURE",
-      paragraph: "San Metal by Ben Amor investit dans les technologies les plus récentes pour vous offrir des solutions adaptées à vos besoins spécifiques."
-    }
-  ];
-
   // Preload all images
   useEffect(() => {
     // Preload all images to ensure smooth transitions
@@ -57,7 +57,7 @@ function Hero() {
     }, 5000); // Change slide every 5 seconds for faster animation
 
     return () => clearInterval(timer);
-  }, [slides.length]);
+  }, []);
   
   const goToSlide = (index) => {
     setCurrentSlide(index);
@@ -134,41 +134,6 @@ function Hero() {
             />
           ))}
         </div>
-      </div>
-    </section>
-  );
-}
-
-function SearchBar() {
-  const [query, setQuery] = useState('');
-  
-  const handleSearch = (e) => {
-    e.preventDefault();
-    // Implement search functionality
-    console.log('Searching for:', query);
-  };
-  
-  return (
-    <section className="py-10 bg-gray-50">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6">
-        <div className="text-center mb-6">
-          <h3 className="text-xl font-medium text-gray-700">Trouvez rapidement ce que vous cherchez</h3>
-        </div>
-        <form onSubmit={handleSearch} className="flex max-w-3xl mx-auto">
-          <input
-            type="text"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            placeholder="Rechercher un produit..."
-            className="flex-grow px-5 py-4 rounded-l-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent shadow-sm text-lg"
-          />
-          <button
-            type="submit"
-            className="bg-red-600 hover:bg-red-700 text-white px-8 py-4 rounded-r-lg transition-colors text-lg font-medium shadow-sm"
-          >
-            Rechercher
-          </button>
-        </form>
       </div>
     </section>
   );
@@ -372,97 +337,6 @@ function ProductsSection() {
   );
 }
 
-function ServicesSection() {
-  const services = [
-    {
-      icon: Scissors,
-      title: "Découpe & perçage sur plan",
-      description: "Service de découpe et perçage précis selon vos spécifications techniques et plans détaillés.",
-      features: [
-        "Découpe plasma",
-        "Perçage de précision",
-        "Cisaillage",
-        "Pliage sur mesure"
-      ]
-    },
-    {
-      icon: ShoppingCart,
-      title: "Fourniture & négoce",
-      description: "Large stock de produits métallurgiques disponibles immédiatement pour vos projets.",
-      features: [
-        "Stock permanent",
-        "Délais courts",
-        "Prix compétitifs",
-        "Livraison possible"
-      ]
-    },
-    {
-      icon: HeadphonesIcon,
-      title: "Conseil technique",
-      description: "Accompagnement expert pour vous aider à choisir les solutions adaptées à vos projets.",
-      features: [
-        "Étude de faisabilité",
-        "Choix des matériaux",
-        "Optimisation coûts",
-        "Support technique"
-      ]
-    }
-  ];
-
-  return (
-    <section id="services" className="py-20 bg-gray-800 text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Header */}
-        <div className="text-center mb-16">
-          <h2 className="text-3xl md:text-4xl font-bold mb-4">
-            Nos services
-          </h2>
-          <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            Des services complets pour accompagner vos projets 
-            de la conception à la réalisation
-          </p>
-        </div>
-
-        {/* Services Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
-          {services.map((service, index) => (
-            <Card key={index} className="bg-white/10 backdrop-blur-sm border-white/20 text-white hover:bg-white/20 transition-all duration-300">
-              <CardHeader className="text-center pb-4">
-                <div className="mx-auto mb-4 p-4 bg-gradient-to-r from-red-600 to-red-800 rounded-full w-16 h-16 flex items-center justify-center shadow-lg">
-                  <service.icon className="h-8 w-8 text-white" />
-                </div>
-                <CardTitle className="text-xl">{service.title}</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-gray-300 mb-6 text-center">
-                  {service.description}
-                </p>
-                
-                <ul className="space-y-2 mb-6">
-                  {service.features.map((feature, featureIndex) => (
-                    <li key={featureIndex} className="flex items-center space-x-2">
-                      <div className="w-1.5 h-1.5 bg-red-600 rounded-full"></div>
-                      <span className="text-sm text-gray-300">{feature}</span>
-                    </li>
-                  ))}
-                </ul>
-                
-                <Button 
-                  variant="ghost" 
-                  className="w-full text-white hover:bg-white/20 border border-white/30"
-                >
-                  En savoir plus
-                  <ArrowRight className="ml-2 h-4 w-4" />
-                </Button>
-              </CardContent>
-            </Card>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
 function ProcessSection() {
   return (
     <section id="process" className="py-20 bg-white">
@@ -504,103 +378,6 @@ function ProcessSection() {
             </div>
           </div>
         </div>
-      </div>
-    </section>
-  );
-}
-
-function ContactSection() {
-  return (
-    <section id="contact" className="py-20 bg-gray-50">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-            Contactez-nous
-          </h2>
-          <p className="text-xl text-gray-600">
-            Besoin d'un devis ou d'informations ? Nous sommes là pour vous accompagner dans vos projets.
-          </p>
-        </div>
-
-        <Card className="shadow-xl border-0">
-          <CardHeader>
-            <CardTitle className="text-2xl text-gray-800">Demande de devis</CardTitle>
-          </CardHeader>
-          <CardContent className="space-y-6">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div className="space-y-2">
-                <label htmlFor="firstName" className="block text-sm font-medium text-gray-700">Prénom *</label>
-                <input 
-                  id="firstName"
-                  type="text"
-                  placeholder="Votre prénom"
-                  className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
-                />
-              </div>
-              <div className="space-y-2">
-                <label htmlFor="lastName" className="block text-sm font-medium text-gray-700">Nom *</label>
-                <input 
-                  id="lastName"
-                  type="text"
-                  placeholder="Votre nom"
-                  className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
-                />
-              </div>
-            </div>
-
-            <div className="space-y-2">
-              <label htmlFor="company" className="block text-sm font-medium text-gray-700">Entreprise</label>
-              <input 
-                id="company"
-                type="text"
-                placeholder="Nom de votre entreprise"
-                className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
-              />
-            </div>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <div className="space-y-2">
-                <label htmlFor="email" className="block text-sm font-medium text-gray-700">Email *</label>
-                <input 
-                  id="email"
-                  type="email"
-                  placeholder="votre@email.com"
-                  className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
-                />
-              </div>
-              <div className="space-y-2">
-                <label htmlFor="phone" className="block text-sm font-medium text-gray-700">Téléphone *</label>
-                <input 
-                  id="phone"
-                  type="tel"
-                  placeholder="+216 XX XXX XXX"
-                  className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
-                />
-              </div>
-            </div>
-
-            <div className="space-y-2">
-              <label htmlFor="message" className="block text-sm font-medium text-gray-700">Message *</label>
-              <textarea
-                id="message"
-                rows={5}
-                placeholder="Détails de votre demande..."
-                className="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent"
-              ></textarea>
-            </div>
-
-            <Button 
-              variant="primary"
-              className="w-full"
-            >
-              Envoyer la demande
-            </Button>
-
-            <p className="text-sm text-gray-500 text-center">
-              Les champs marqués d'un * sont obligatoires
-            </p>
-          </CardContent>
-        </Card>
       </div>
     </section>
   );

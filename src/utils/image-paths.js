@@ -27,8 +27,10 @@ export const getProductSpecImagePath = (filename) => {
   return `${BASE_SPEC_IMAGE_PATH}/${filename}`;
 };
 
-export default {
+const imagePaths = {
   getCategoryImagePath,
   getProductImagePath,
   getProductSpecImagePath
 };
+
+export default imagePaths;

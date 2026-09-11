@@ -98,8 +98,10 @@ export const isWebPSupported = () => {
   });
 };
 
-export default {
+const imageCompressor = {
   compressImage,
   createLQIP,
   isWebPSupported,
 };
+
+export default imageCompressor;

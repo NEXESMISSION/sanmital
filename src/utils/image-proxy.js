@@ -42,6 +42,8 @@ export function getProxiedImageUrl(url) {
   return url;
 }
 
-export default {
+const imageProxy = {
   getProxiedImageUrl
 };
+
+export default imageProxy;
