@@ -6,6 +6,7 @@ import { Button } from '../components/ui/button';
 import { getProduct, getProductsByCategory, getAllProducts } from '../data/products';
 import OptimizedImage from '../components/ui/OptimizedImage';
 import SpecImage from '../components/ui/SpecImage';
+import SpecTables from '../components/ui/SpecTables';
 import SEO from '../components/SEO/SEO';
 import { productSchema, breadcrumbSchema } from '../components/SEO/structuredData';
 
@@ -198,6 +199,10 @@ function ProductPage() {
                   <li key={index} className="text-gray-700">{spec}</li>
                 ))}
               </ul>
+
+              {product.tables && product.tables.length > 0 && (
+                <SpecTables tables={product.tables} />
+              )}
               
               <h3 className="text-xl font-bold text-gray-900 mb-4">Applications</h3>
               <p className="text-gray-700 mb-8">

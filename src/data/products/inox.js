@@ -1,20 +1,22 @@
+import inoxTables from './inox_tables';
+
 const inox = [
   {
     id: "inox-tube-rond",
     title: "Tube rond inox 304L/316L",
     image: "/assets/images/products/inox/inox-tube-rond.webp",
     specImage: null,
-    description: "Tubes ronds inox pour garde-corps, rampes et applications décoratives",
-    longDescription: "Le tube rond inox est le produit de base des rampes, mains courantes, garde-corps et mobiliers. Le 304L convient aux usages intérieurs, tandis que le 316L est conseillé en extérieur et en bord de mer.",
+    description: "Tubes ronds inox 304L et 316L selon ASTM A312 pour le transport de fluides",
+    longDescription: "Conformes à la norme ASTM A312, ces tubes ronds en 304L et 316L sont destinés au transport de fluides dans tout type d'industries. Le 316L, enrichi en molybdène, est conseillé pour les milieux les plus corrosifs.",
     category: "inox",
     specifications: [
-      "Norme: ASTM A554 / EN 10296-2",
-      "Diamètres: de 12mm à 114mm",
-      "Épaisseur: de 1mm à 3mm",
-      "Nuances: 304L ou 316L",
-      "Finition: brossée ou polie miroir",
+      "Norme: ASTM A312",
+      "Nuances: 304L (1.4307) ou 316L (1.4404)",
+      "Diamètres extérieurs: de 6mm à 114,3mm",
+      "Épaisseur: de 1mm à 3,05mm selon diamètre",
       "Longueur standard: 6m"
-    ]
+    ],
+    tables: inoxTables["inox-tube-rond"]
   },
   {
     id: "inox-tube-carre",
@@ -25,12 +27,13 @@ const inox = [
     longDescription: "Le tube carré inox combine rigidité et esthétique. Il est très utilisé en menuiserie métallique, pour les portails, garde-corps, mobilier et structures légères exposées aux intempéries.",
     category: "inox",
     specifications: [
-      "Dimensions: de 10x10mm à 100x100mm",
-      "Épaisseur: de 1mm à 3mm",
-      "Nuances: 304 ou 316L",
-      "Finition: brossée ou polie miroir",
+      "Normes: EN 10305-5, EN 10219-2",
+      "Nuance: 304 (1.4301)",
+      "Dimensions: de 16x16mm à 120x120mm",
+      "Épaisseur: de 1mm à 4mm selon dimensions",
       "Longueur standard: 6m"
-    ]
+    ],
+    tables: inoxTables["inox-tube-carre"]
   },
   {
     id: "inox-tube-rectangulaire",
@@ -41,12 +44,13 @@ const inox = [
     longDescription: "Le tube rectangulaire inox apporte une bonne résistance à la flexion avec un rendu moderne. Il est apprécié pour les cadres, châssis, mains courantes, enseignes et mobilier.",
     category: "inox",
     specifications: [
-      "Dimensions: de 20x10mm à 120x60mm",
-      "Épaisseur: de 1mm à 3mm",
-      "Nuances: 304 ou 316L",
-      "Finition: brossée ou polie miroir",
+      "Normes: EN 10305-5, EN 10219-2",
+      "Nuance: 304 (1.4301)",
+      "Dimensions: de 30x15mm à 100x40mm",
+      "Épaisseur: de 1mm à 3mm selon dimensions",
       "Longueur standard: 6m"
-    ]
+    ],
+    tables: inoxTables["inox-tube-rectangulaire"]
   },
   {
     id: "inox-tube-rond-din",
@@ -54,16 +58,17 @@ const inox = [
     image: "/assets/images/products/inox/inox-tube-rond-din.webp",
     specImage: null,
     description: "Tubes inox sanitaires DIN pour les installations agroalimentaires",
-    longDescription: "Fabriqués selon la norme DIN 11850, ces tubes présentent une surface intérieure lisse qui limite la rétention de matière et facilite le nettoyage. Ils sont conçus pour les circuits de transfert de liquides dans les laiteries, huileries, brasseries et industries pharmaceutiques.",
+    longDescription: "Fabriqués selon la norme DIN 11850 et soudés laser, ces tubes présentent une surface intérieure lisse qui limite la rétention de matière et facilite le nettoyage. Le 304L DIN est destiné à l'agroalimentaire et aux industries des boissons, le 316L DIN aux industries pharmaceutiques.",
     category: "inox",
     specifications: [
-      "Norme: DIN 11850 série 2",
-      "Nuances: 304L ou 316L",
-      "Diamètres: de DN10 à DN100",
-      "Épaisseur: de 1,5mm à 2mm",
-      "Finition: intérieur et extérieur poli",
+      "Normes: EN 10217-7 TC1, DIN 11850",
+      "Nuances: 304L DIN (1.4307) ou 316L DIN (1.4404)",
+      "Soudure: laser",
+      "Diamètres extérieurs: de 28mm à 104mm",
+      "Épaisseur: 1,5mm ou 2mm",
       "Longueur standard: 6m"
-    ]
+    ],
+    tables: inoxTables["inox-tube-rond-din"]
   },
   {
     id: "inox-tube-rond-sms",
@@ -79,7 +84,8 @@ const inox = [
       "Diamètres extérieurs: de 25,4mm à 101,6mm (jusqu'à 76,1mm en 316L)",
       "Épaisseur: de 1,2mm à 2mm",
       "Longueur standard: 6m"
-    ]
+    ],
+    tables: inoxTables["inox-tube-rond-sms"]
   },
   {
     id: "inox-tube-rond-304l-316l",
@@ -94,9 +100,10 @@ const inox = [
       "Nuances: 304L (1.4307) ou 316L (1.4404)",
       "Soudure: laser (transport de fluides) ou HF (construction et mécanique)",
       "Diamètres extérieurs: de 10mm à 508mm (jusqu'à 323,9mm en 316L)",
-      "Épaisseur: à partir de 0,8mm selon diamètre",
+      "Épaisseur: de 0,8mm à 4mm selon diamètre",
       "Longueur standard: 6m"
-    ]
+    ],
+    tables: inoxTables["inox-tube-rond-304l-316l"]
   },
   {
     id: "inox-tube-rond-304l",
@@ -111,25 +118,27 @@ const inox = [
       "Nuance: 304 (1.4301)",
       "Soudure: HF",
       "Diamètres extérieurs: de 10mm à 114,3mm",
+      "Épaisseur: de 1mm à 2mm selon diamètre",
       "Longueur standard: 6m"
-    ]
+    ],
+    tables: inoxTables["inox-tube-rond-304l"]
   },
   {
     id: "inox-tube-schedule",
     title: "Tube rond schedule 10/40",
     image: "/assets/images/products/inox/inox-tube-schedule.webp",
     specImage: null,
-    description: "Tubes inox schedule 10S et 40S pour tuyauteries industrielles",
-    longDescription: "Dimensionnés selon la norme ASTM A312, les tubes schedule sont destinés aux réseaux de tuyauterie sous pression : eau, vapeur, air comprimé, produits chimiques ou pétroliers.",
+    description: "Tubes inox schedule 10 et 40 pour tuyauteries industrielles",
+    longDescription: "Dimensionnés selon la norme ASTM A312, les tubes schedule 10 et 40 sont destinés au transport de fluides dans les industries pétrolières, chimiques et gazières, en environnement corrosif ou à haute température.",
     category: "inox",
     specifications: [
       "Norme: ASTM A312",
-      "Épaisseurs: schedule 10S et 40S",
-      "Nuances: 304L ou 316L",
-      "Diamètres: de 1/4\" à 12\"",
-      "Fabrication: soudé ou sans soudure",
+      "Nuances: 304L (1.4307) ou 316L (1.4404)",
+      "Schedule 10: diamètres de 21,3mm à 219,1mm",
+      "Schedule 40: diamètres de 21,3mm à 114,3mm",
       "Longueur standard: 6m"
-    ]
+    ],
+    tables: inoxTables["inox-tube-schedule"]
   },
   {
     id: "inox-raccords-vannerie",
@@ -140,13 +149,14 @@ const inox = [
     longDescription: "Pour compléter vos lignes de tuyauterie, nous proposons une gamme de raccords et de vannes en inox compatibles avec nos tubes. Ils garantissent l'étanchéité et l'hygiène des installations industrielles et alimentaires.",
     category: "inox",
     specifications: [
-      "Coudes 45° et 90°, tés et réductions",
-      "Brides et collets",
-      "Raccords SMS, DIN et clamp",
-      "Vannes à boisseau sphérique et vannes papillon",
+      "Normes: AISI, SMS, DIN, Schedule, ASTM",
       "Nuances: 304L ou 316L",
-      "Raccordement: à souder, fileté ou clamp"
-    ]
+      "Coudes, tés et réductions",
+      "Brides, colliers et collerettes",
+      "Vannes et clapets",
+      "Boulonnerie"
+    ],
+    tables: inoxTables["inox-raccords-vannerie"]
   },
   {
     id: "inox-tole-alimentaire",
@@ -157,12 +167,13 @@ const inox = [
     longDescription: "Non poreuse et facile à désinfecter, la tôle inox alimentaire est la référence pour les cuisines professionnelles, les plans de travail, les hottes, les chambres froides et les équipements de transformation alimentaire.",
     category: "inox",
     specifications: [
-      "Nuances: 304L ou 316L",
-      "Épaisseur: de 0,5mm à 6mm",
-      "Formats: 1000x2000mm, 1250x2500mm, 1500x3000mm",
-      "Finition: 2B ou brossée",
+      "Normes: EN 10088-2, ASTM A240",
+      "Nuances: 304L (1.4307) ou 316L (1.4404)",
+      "Épaisseur: de 0,4mm à 20mm",
+      "Formats: 1000x2000mm, 1250x2500mm, 1500x3000mm selon épaisseur",
       "Découpe et pliage sur demande"
-    ]
+    ],
+    tables: inoxTables["inox-tole-alimentaire"]
   },
   {
     id: "inox-tole-larmee",
@@ -173,12 +184,12 @@ const inox = [
     longDescription: "Grâce à son relief en larmes, la tôle larmée inox assure une bonne adhérence tout en résistant à l'humidité et aux produits de nettoyage. Elle est utilisée pour les planchers de camions, les marches d'escalier, les passerelles et les sols des locaux techniques ou alimentaires.",
     category: "inox",
     specifications: [
-      "Nuances: 304 ou 316L",
-      "Épaisseur: de 2mm à 6mm",
+      "Épaisseur: de 2mm à 4mm",
       "Formats: 1000x2000mm, 1250x2500mm, 1500x3000mm",
       "Surface: relief antidérapant en larmes",
       "Découpe sur mesure disponible"
-    ]
+    ],
+    tables: inoxTables["inox-tole-larmee"]
   },
   {
     id: "inox-bobine",
@@ -189,13 +200,12 @@ const inox = [
     longDescription: "Nos bobines inox laminées à froid offrent une surface régulière et une épaisseur constante sur toute la longueur. Elles alimentent les lignes de refendage, de découpe et de profilage pour la production de pièces en série, d'équipements de cuisine ou d'éléments d'habillage.",
     category: "inox",
     specifications: [
-      "Nuances: 304, 304L, 316L ou 430",
-      "Épaisseur: de 0,4mm à 3mm",
+      "Laminage: à froid",
+      "Épaisseur: de 0,6mm à 3mm",
       "Largeur: 1000mm, 1250mm ou 1500mm",
-      "Finition: 2B, BA ou brossée",
-      "Norme: EN 10088-2",
       "Refendage et découpe à longueur sur demande"
-    ]
+    ],
+    tables: inoxTables["inox-bobine"]
   },
   {
     id: "inox-bobine-laminee-chaud",
@@ -208,8 +218,10 @@ const inox = [
     specifications: [
       "Laminage: à chaud",
       "Épaisseur: de 4mm à 6mm",
+      "Largeur: 1000mm, 1250mm ou 1500mm",
       "Refendage et découpe à longueur sur demande"
-    ]
+    ],
+    tables: inoxTables["inox-bobine-laminee-chaud"]
   },
   {
     id: "inox-tole-decorative",
@@ -221,27 +233,28 @@ const inox = [
     category: "inox",
     specifications: [
       "Normes: EN 10028-7, ASTM A240",
+      "Nuance: 430 (1.4016)",
       "Épaisseur: de 0,4mm à 2mm",
       "Format: 1000x2000mm",
-      "Finitions décoratives variées",
       "Découpe et pliage sur demande"
-    ]
+    ],
+    tables: inoxTables["inox-tole-decorative"]
   },
   {
     id: "inox-rond-plein",
     title: "Rond plein inox",
     image: "/assets/images/products/inox/inox-rond-plein.webp",
     specImage: null,
-    description: "Barres rondes pleines en inox pour usinage et fabrication",
-    longDescription: "Les ronds pleins inox servent à la fabrication d'axes, de pièces usinées, de visserie, de balustres ou d'éléments décoratifs. Ils offrent une bonne usinabilité et une excellente tenue à la corrosion.",
+    description: "Barres pleines en inox pour usinage et fabrication",
+    longDescription: "Les barres pleines inox servent à la fabrication d'axes, de pièces usinées, de supports ou d'éléments décoratifs. Elles offrent une bonne usinabilité et une excellente tenue à la corrosion.",
     category: "inox",
     specifications: [
-      "Nuances: 303, 304L ou 316L",
-      "Diamètres: de 6mm à 150mm",
-      "État: étiré ou tourné",
-      "Longueur: 3m ou 6m",
+      "Normes: ASTM A276 / A470, EN 10088-3, tolérance H9",
+      "Largeurs: de 20mm à 100mm",
+      "Épaisseur: de 3mm à 10mm selon largeur",
       "Découpe à longueur sur demande"
-    ]
+    ],
+    tables: inoxTables["inox-rond-plein"]
   },
   {
     id: "inox-corniere",
@@ -252,12 +265,12 @@ const inox = [
     longDescription: "La cornière inox sert de renfort, de support ou d'élément de finition. On la retrouve dans les châssis, cadres, rails, protections d'angles et ouvrages exposés à l'humidité.",
     category: "inox",
     specifications: [
+      "Nuances: 304 / 304L (1.4301 / 1.4307)",
       "Dimensions: de 20x20mm à 100x100mm",
-      "Épaisseur: de 2mm à 10mm",
-      "Nuances: 304 ou 316L",
-      "Fabrication: laminée ou pliée",
+      "Épaisseur: de 3mm à 10mm selon dimensions",
       "Longueur standard: 6m"
-    ]
+    ],
+    tables: inoxTables["inox-corniere"]
   }
 ];
 
