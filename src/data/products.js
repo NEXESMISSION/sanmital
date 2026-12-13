@@ -4,6 +4,9 @@ import tubes from './products/tubes';
 import tubeGalvanise from './products/tube_galvanise';
 import panneauxSandwich from './products/panneaux_sandwich';
 import lamesRideaux from './products/lames_rideaux';
+import porteGarage from './products/porte_garage';
+import voletRoulant from './products/volet_roulant';
+import automatisme from './products/automatisme';
 import pannes from './products/pannes';
 import ferMarchands from './products/fer_marchands';
 import accessoiresCharpente from './products/accessoires_charpente';
@@ -21,6 +24,9 @@ const products = [
   ...tubeGalvanise,
   ...panneauxSandwich,
   ...lamesRideaux,
+  ...porteGarage,
+  ...voletRoulant,
+  ...automatisme,
   ...pannes,
   ...ferMarchands,
   ...accessoiresCharpente,
@@ -41,6 +47,9 @@ export const getProductsByCategory = (categoryId) => {
     'tube_galvanise': 'tube_galvanise',
     'panneaux_sandwich': 'panneaux_sandwich',
     'lames_rideaux': 'lames_rideaux',
+    'porte_garage': 'porte_garage',
+    'volet_roulant': 'volet_roulant',
+    'automatisme': 'automatisme',
     'pannes': 'pannes',
     'fer_marchands': 'fer_marchands',
     'accessoires_charpente': 'accessoires_charpente',

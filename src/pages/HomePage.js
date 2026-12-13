@@ -174,6 +174,9 @@ function ProductsSection() {
     tube_galvanise: "/assets/images/thumnailes/tube galvanisé.webp",
     panneaux_sandwich: "/assets/images/thumnailes/Panneaux Sandwich.webp",
     lames_rideaux: "/assets/images/thumnailes/Lames rideaux et accessoires portes.webp",
+    porte_garage: "/assets/images/products/porte-garage/porte-sectionnelle.webp",
+    volet_roulant: "/assets/images/products/volet-roulant/monobloc-pvc.webp",
+    automatisme: "/assets/images/products/automatisme/elixo-500.webp",
     pannes: "/assets/images/thumnailes/Pannes C et Z.webp",
     fer_marchands: "/assets/images/thumnailes/Fer marchands.webp",
     accessoires_charpente: "/assets/images/thumnailes/Accessoires Charpente.webp",
@@ -194,7 +197,10 @@ function ProductsSection() {
     { id: 'accessoires_charpente', title: 'Accessoires Charpente' },
     { id: 'aciers_speciaux', title: 'Aciers Spéciaux' },
     { id: 'ossature_metallique', title: 'Ossature métallique' },
-    { id: 'inox', title: 'Inox' }
+    { id: 'inox', title: 'Inox' },
+    { id: 'porte_garage', title: 'Porte de garage' },
+    { id: 'volet_roulant', title: 'Volet roulant' },
+    { id: 'automatisme', title: 'Automatisme' }
   ];
 
   return (

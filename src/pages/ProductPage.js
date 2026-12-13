@@ -4,6 +4,7 @@ import { ArrowRight, ArrowLeft, ChevronRight } from 'lucide-react';
 import { Card, CardContent } from '../components/ui/card';
 import { Button } from '../components/ui/button';
 import { getProduct, getProductsByCategory, getAllProducts } from '../data/products';
+import { getCategory } from '../data/categories';
 import OptimizedImage from '../components/ui/OptimizedImage';
 import SpecImage from '../components/ui/SpecImage';
 import SpecTables from '../components/ui/SpecTables';
@@ -154,7 +155,7 @@ function ProductPage() {
               <div className="bg-gray-50 rounded-lg p-6 mb-8">
                 <h3 className="text-lg font-semibold mb-4">Catégorie</h3>
                 <span className="inline-block bg-gray-200 rounded-full px-3 py-1 text-sm font-semibold text-gray-700">
-                  {product.category.charAt(0).toUpperCase() + product.category.slice(1)}
+                  {getCategory(product.category)?.title || product.category.charAt(0).toUpperCase() + product.category.slice(1)}
                 </span>
               </div>
               

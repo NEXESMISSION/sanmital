@@ -3,7 +3,31 @@ import { Button } from "./ui/button";
 import { Phone, Mail, MapPin, Clock, ExternalLink, Check, AlertCircle } from "lucide-react";
 import { submitFormToGoogleSheet, validateFormData } from "../utils/formSubmission";
 
+// Company locations shown in the address card and the map switcher
+const locations = [
+  {
+    id: "siege",
+    label: "Administration & Siège",
+    address: "Sfax, Route Lafrane Km 1",
+    mapTitle: "PPWX+CFX STE SAN METAL By BEN AMOR, Sfax",
+    embedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3273.8!2d10.7484!3d34.7464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1301d3006e925ec5%3A0x9873d99edde1ae67!2sPPWX%2BCFX%20STE%20SAN%20METAL%20By%20BEN%20AMOR%2C%20Sfax!5e0!3m2!1sen!2stn!4v1234567890123!5m2!1sen!2stn",
+    mapsUrl: "https://www.google.com/maps?q=PPWX+CFX+STE+SAN+METAL+By+BEN+AMOR,+Sfax&ftid=0x1301d3006e925ec5:0x9873d99edde1ae67"
+  },
+  {
+    id: "depot",
+    label: "Dépôt central",
+    address: "Sfax, Route Mahdia Km 10",
+    mapTitle: "Dépôt central SANMETAL, Route Mahdia Km 10, Sfax",
+    embedUrl: "https://maps.google.com/maps?q=34.8252941,10.8145779&z=16&hl=fr&output=embed",
+    mapsUrl: "https://maps.app.goo.gl/SerXHQ1nPHv5wRKY6"
+  }
+];
+
 export function Contact() {
+  // Location shown on the map
+  const [activeLocation, setActiveLocation] = useState(0);
+  const currentLocation = locations[activeLocation];
+
   // Form state
   const [formData, setFormData] = useState({
     name: "",
@@ -178,13 +202,17 @@ export function Contact() {
                   <MapPin className="h-6 w-6 text-red-700" />
                 </div>
                 <div>
-                  <h3 className="text-lg font-semibold text-gray-900">Adresse</h3>
-                  <p className="text-gray-600 text-sm">Visitez notre siège</p>
+                  <h3 className="text-lg font-semibold text-gray-900">Adresses</h3>
+                  <p className="text-gray-600 text-sm">Notre siège et notre dépôt central</p>
                 </div>
               </div>
-              <div className="pl-16">
-                <p className="text-gray-700">Sfax, Route Lafrane</p>
-                <p className="text-gray-700">Route Mahdia Km 8</p>
+              <div className="pl-16 space-y-3">
+                {locations.map((location) => (
+                  <div key={location.id}>
+                    <p className="text-sm font-semibold text-red-700">{location.label}</p>
+                    <p className="text-gray-700">{location.address}</p>
+                  </div>
+                ))}
                 <p className="text-gray-700">Sfax - Tunisie</p>
               </div>
             </div>
@@ -210,26 +238,45 @@ export function Contact() {
           {/* Map Section */}
           <div className="bg-white shadow-lg overflow-hidden">
             <div className="p-6 border-b border-gray-200">
-              <h3 className="text-lg font-semibold text-gray-900 mb-2">Notre localisation</h3>
-              <p className="text-gray-600">PPWX+CFX STE SAN METAL By BEN AMOR, Sfax</p>
+              <h3 className="text-lg font-semibold text-gray-900 mb-3">Nos localisations</h3>
+              <div className="grid grid-cols-2 gap-2 mb-3" role="tablist" aria-label="Choisir une localisation">
+                {locations.map((location, index) => (
+                  <button
+                    key={location.id}
+                    type="button"
+                    role="tab"
+                    aria-selected={activeLocation === index}
+                    onClick={() => setActiveLocation(index)}
+                    className={`px-3 py-2 text-sm font-semibold border transition-colors ${
+                      activeLocation === index
+                        ? "bg-red-700 border-red-700 text-white"
+                        : "bg-white border-gray-300 text-gray-700 hover:border-red-700 hover:text-red-700"
+                    }`}
+                  >
+                    {location.label}
+                  </button>
+                ))}
+              </div>
+              <p className="text-gray-600">{currentLocation.mapTitle}</p>
             </div>
             <div className="aspect-[4/3]">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3273.8!2d10.7484!3d34.7464!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1301d3006e925ec5%3A0x9873d99edde1ae67!2sPPWX%2BCFX%20STE%20SAN%20METAL%20By%20BEN%20AMOR%2C%20Sfax!5e0!3m2!1sen!2stn!4v1234567890123!5m2!1sen!2stn"
+                key={currentLocation.id}
+                src={currentLocation.embedUrl}
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="SAN METAL BY BEN AMOR Location"
+                title={`SAN METAL BY BEN AMOR - ${currentLocation.label}`}
               />
             </div>
             <div className="p-4">
-              <Button 
-                variant="outline" 
+              <Button
+                variant="outline"
                 className="w-full border-red-700 text-red-700 hover:bg-red-50"
-                onClick={() => window.open('https://www.google.com/maps?q=PPWX+CFX+STE+SAN+METAL+By+BEN+AMOR,+Sfax&ftid=0x1301d3006e925ec5:0x9873d99edde1ae67', '_blank')}
+                onClick={() => window.open(currentLocation.mapsUrl, '_blank')}
               >
                 <ExternalLink className="mr-2 h-4 w-4" />
                 Ouvrir dans Google Maps
