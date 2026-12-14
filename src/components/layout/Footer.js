@@ -29,7 +29,11 @@ function Footer({ isAboutPage }) {
             <div className="space-y-2">
               <div className="flex items-center space-x-3">
                 <Phone className="h-5 w-5 text-red-600" />
-                <span className="text-gray-300">(+216) 36 11 02 58</span>
+                <a href="tel:+21636110258" className="text-gray-300 hover:text-white transition-colors">(+216) 36 11 02 58</a>
+              </div>
+              <div className="flex items-center space-x-3">
+                <Phone className="h-5 w-5 text-red-600" />
+                <a href="tel:+21697712721" className="text-gray-300 hover:text-white transition-colors">(+216) 97 71 27 21</a>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="h-5 w-5 text-red-600" />
